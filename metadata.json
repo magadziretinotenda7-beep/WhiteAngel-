@@ -1,0 +1,6 @@
+{
+  "name": "NYAMA BATTLE",
+  "description": "The ultimate destination for meat lovers and grill masters. Discover premium products and artisanal BBQ services.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
